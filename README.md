@@ -57,6 +57,7 @@ Output:
 ```
 duration: 3s
 size: 123456
+process cost: 2ms
 ```
 
 ## Development

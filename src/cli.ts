@@ -21,9 +21,12 @@ if (!existsSync(filePath)) {
 }
 
 (async () => {
+  const startTime = Date.now();
   const result = await getVideoDuration(filePath);
+  const costMs = Date.now() - startTime;
   console.log(`duration: ${result.duration}s`);
   console.log(`size: ${result.size}`);
+  console.log(`process cost: ${costMs}ms`);
 })().catch((error) => {
   console.error(error instanceof Error ? error.message : String(error));
   process.exit(1);
