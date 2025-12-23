@@ -1,0 +1,22 @@
+# Source and tests
+src
+tests
+
+# Tooling and config
+.github
+.vscode
+.tsdown
+
+# TypeScript/build config
+*.ts
+tsconfig.json
+tsdown.config.ts
+
+# Logs and caches
+*.log
+.pnpm-store
+node_modules
+
+# Misc
+.DS_Store
+.serena

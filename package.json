@@ -1,0 +1,73 @@
+{
+  "name": "@picgo/video-duration",
+  "type": "module",
+  "version": "0.0.0",
+  "description": "Blazing fast, zero-dependency video duration sniffer for Node.js—no FFmpeg required.",
+  "author": "Molunerfinn <marksz@teamsz.xyz>",
+  "license": "MIT",
+  "homepage": "https://github.com/PicGo/video-duration#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PicGo/video-duration.git"
+  },
+  "bugs": {
+    "url": "https://github.com/PicGo/video-duration/issues"
+  },
+  "exports": {
+    ".": {
+      "require": "./dist/index.cjs",
+      "import": "./dist/index.mjs"
+    },
+    "./cli": {
+      "require": "./dist/cli.cjs",
+      "import": "./dist/cli.mjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "video-duration": "./dist/cli.cjs"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.cts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "test": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm run build",
+    "prepare": "husky",
+    "release": "bump-version"
+  },
+  "husky": {
+    "hooks": {
+      "commit-msg": "commitlint -E HUSKY_GIT_PARAMS"
+    }
+  },
+  "config": {
+    "commitizen": {
+      "path": "./node_modules/cz-customizable"
+    },
+    "cz-customizable": {
+      "config": "./node_modules/@picgo/bump-version/.cz-config.js"
+    }
+  },
+  "commitlint": {
+    "extends": [
+      "./node_modules/@picgo/bump-version/commitlint-picgo"
+    ]
+  },
+  "devDependencies": {
+    "@picgo/bump-version": "^2.0.0",
+    "@types/node": "^25.0.3",
+    "bumpp": "^10.3.2",
+    "commitizen": "^4.3.1",
+    "cz-customizable": "^7.5.1",
+    "tsdown": "^0.18.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.16"
+  }
+}
