@@ -3,6 +3,18 @@
   "type": "module",
   "version": "1.0.1",
   "description": "Blazing fast, zero-dependency video duration sniffer for Node.js—no FFmpeg required.",
+  "keywords": [
+    "video",
+    "duration",
+    "metadata",
+    "mp4",
+    "webm",
+    "mkv",
+    "avi",
+    "wmv",
+    "cli",
+    "nodejs"
+  ],
   "author": "Molunerfinn <marksz@teamsz.xyz>",
   "license": "MIT",
   "homepage": "https://github.com/PicGo/video-duration#readme",
